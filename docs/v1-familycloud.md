@@ -1,3 +1,7 @@
+> **Archived: v1, January 2026.** This was the first version of the server: Immich and Plex in
+> Docker Compose on a repurposed laptop with 2 GB of RAM. It has since been rebuilt as a Proxmox
+> host; see the [main README](../README.md). Kept unchanged below as the starting point.
+
 # 📸 FamilyCloud: Self-Hosted Photo Management System
 
 A professional-grade personal cloud migration from Google Photos to a self-hosted Immich instance, running on a repurposed legacy laptop.
